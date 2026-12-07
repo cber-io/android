@@ -20,6 +20,7 @@ https://github.com/cber-io/android/releases/download/<tag>/<apk>
 
 | 版本 | 下载（大陆） | SHA-256 |
 |---|---|---|
+| 1.0.5 (33) | [cber_com_1.0.5_33.apk](https://gh-proxy.com/https://github.com/cber-io/android/releases/download/v1.0.5-33/cber_com_1.0.5_33.apk) | `4272f9ca422a30ffade71fbff2db311a733f3bcd1d510228428c31845f900690` |
 | 1.0.4 (32) | [cber_com_1.0.4_32.apk](https://gh-proxy.com/https://github.com/cber-io/android/releases/download/v1.0.4-32/cber_com_1.0.4_32.apk) | `ce7682f47893cd55b5f96434ed69c4ddea615a8978bfe26e89987a36d5701102` |
 | 1.0.3 (31) | [cber_com_1.0.3_31.apk](https://gh-proxy.com/https://github.com/cber-io/android/releases/download/v1.0.3-31/cber_com_1.0.3_31.apk) | `683b1bf5a7f42595f23d10d4583d2971c053eb030e8338ce10af4d43f99da090` |
 | 1.0.2 (29) | [cber_com_1.0.2_29.apk](https://gh-proxy.com/https://github.com/cber-io/android/releases/download/v1.0.2-29/cber_com_1.0.2_29.apk) | `084af04e29430f06480c1ab3dc2093b7097271f8657dfb3f361394f69968672d` |
